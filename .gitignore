@@ -1,3 +1,62 @@
+# ===================================
+# Node.js
+# ===================================
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Ambiente
 .env
+.env.local
+.env.*.local
+
+# Logs
+logs
 *.log
+*.out
+*.err
+
+# Cache
+.cache/
+dist/
+build/
+
+# IDEs e configs locais
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# ===================================
+# Flutter
+# ===================================
+# Flutter/Dart related
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# Build outputs
+build/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Android
+*.iml
+.gradle/
+local.properties
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
